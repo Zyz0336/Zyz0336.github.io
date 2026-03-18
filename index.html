@@ -1,64 +1,185 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>CPT208 - Your Group Name</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CPT208 | Group B1</title>
     <style>
-        /* 简单样式，和示例风格接近 */
-        body { font-family: Arial, sans-serif; margin: 0; padding: 20px; max-width: 1200px; margin: 0 auto; }
-        nav { background: #0F4C81; padding: 15px; margin-bottom: 20px; }
-        nav a { color: white; margin-right: 20px; text-decoration: none; }
-        .section { background: #f8f8f8; padding: 20px; border-radius: 8px; margin-bottom: 20px; }
-        .member-card, .persona-card { background: white; padding: 15px; border-radius: 8px; margin: 10px 0; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background: #f0f2f5;
+            color: #333;
+        }
+        /* 导航栏 */
+        header {
+            background: linear-gradient(135deg, #1e3a8a, #3b82f6);
+            color: white;
+            padding: 1.5rem 2rem;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        header h1 {
+            font-size: 1.8rem;
+            margin-bottom: 0.5rem;
+        }
+        header p {
+            opacity: 0.9;
+            font-size: 0.95rem;
+        }
+        nav {
+            margin-top: 1rem;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-right: 1.5rem;
+            font-weight: 500;
+            transition: opacity 0.2s;
+        }
+        nav a:hover {
+            opacity: 0.7;
+        }
+        /* 容器 */
+        .container {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 2rem;
+        }
+        /* 板块标题 */
+        .section-title {
+            font-size: 1.5rem;
+            margin-bottom: 1.2rem;
+            color: #1e3a8a;
+            border-left: 4px solid #3b82f6;
+            padding-left: 0.8rem;
+        }
+        /* 卡片布局 */
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 3rem;
+        }
+        .card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 12px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+        }
+        .card h3 {
+            color: #1e3a8a;
+            margin-bottom: 0.8rem;
+        }
+        .card p {
+            color: #666;
+            line-height: 1.6;
+        }
+        /* 进度日志 */
+        .progress-log {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 12px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+        }
+        .progress-log ul {
+            list-style: none;
+        }
+        .progress-log li {
+            padding: 0.6rem 0;
+            border-bottom: 1px solid #eee;
+        }
+        .progress-log li:last-child {
+            border-bottom: none;
+        }
     </style>
 </head>
 <body>
-    <nav>
-        <h1>CPT208 – Your Group Name</h1>
-        <a href="#about">About</a>
-        <a href="#team">Team</a>
-        <a href="#personas">Personas</a>
-        <a href="#progress">Progress</a>
-    </nav>
+    <header>
+        <h1>CPT208 – B1 XJTLU Group Discussions</h1>
+        <p>Process Portfolio | Human-Centric Computing</p>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#team">Team</a>
+            <a href="#personas">Personas</a>
+            <a href="#progress">Progress</a>
+        </nav>
+    </header>
 
-    <div id="about" class="section">
-        <h2>About the Project</h2>
-        <p>这里写你的项目介绍，和示例一样：目标、用户、场景...</p>
-    </div>
+    <div class="container">
+        <!-- About 板块 -->
+        <section id="about">
+            <h2 class="section-title">About the Project</h2>
+            <div class="card">
+                <p>This project explores playful and human-centric ways to support group discussions at XJTLU. Our target users include XJTLU students, language teachers, and academic teachers. The system is intended for mobile and PC use in onsite discussion contexts.</p>
+            </div>
+        </section>
 
-    <div id="team" class="section">
-        <h2>Group Members</h2>
-        <div class="member-card">
-            <h3>Zhaoguang Hu</h3>
-            <p>Student ID: 2257688</p>
-            <img src="你的头像链接" alt="头像" width="100">
-            <p>你的自我介绍...</p>
-        </div>
-        <!-- 复制上面的 member-card，添加其他组员 -->
-    </div>
+        <!-- Team 板块 -->
+        <section id="team" style="margin-top: 3rem;">
+            <h2 class="section-title">Group Members</h2>
+            <div class="card-grid">
+                <div class="card">
+                    <h3>Zhaoguang Hu</h3>
+                    <p><strong>Student ID:</strong> 2257688</p>
+                    <p>this is a short self-introduction.</p>
+                </div>
+                <div class="card">
+                    <h3>Haoyu Chen</h3>
+                    <p><strong>Student ID:</strong> 2361801</p>
+                    <p>this is a short self-introduction.</p>
+                </div>
+                <div class="card">
+                    <h3>Member 3</h3>
+                    <p><strong>Student ID:</strong> XXXXXXX</p>
+                    <p>this is a short self-introduction.</p>
+                </div>
+                <div class="card">
+                    <h3>Member 4</h3>
+                    <p><strong>Student ID:</strong> XXXXXXX</p>
+                    <p>this is a short self-introduction.</p>
+                </div>
+            </div>
+        </section>
 
-    <div id="personas" class="section">
-        <h2>Personas</h2>
-        <div class="persona-card">
-            <h3>Persona 1 – Student</h3>
-            <p><strong>Goal:</strong> Participate confidently in discussions.</p>
-            <p><strong>Pain Point:</strong> Feels nervous and does not know when to speak.</p>
-            <p><strong>10-80-10 Rule:</strong> 10%: 极度内向，几乎不发言；80%: 偶尔发言，需要鼓励；10%: 积极主动，带动讨论</p>
-        </div>
-        <div class="persona-card">
-            <h3>Persona 2 – Teacher</h3>
-            <p><strong>Goal:</strong> Encourage balanced and meaningful participation.</p>
-            <p><strong>Pain Point:</strong> Hard to monitor engagement and discussion quality.</p>
-            <p><strong>10-80-10 Rule:</strong> 10%: 完全依赖系统辅助管理；80%: 结合系统与人工引导；10%: 不需要系统，自己能掌控全场</p>
-        </div>
-    </div>
+        <!-- Personas 板块 -->
+        <section id="personas" style="margin-top: 3rem;">
+            <h2 class="section-title">Personas (10-80-10 Rule)</h2>
+            <div class="card-grid">
+                <div class="card">
+                    <h3>Persona 1 – Typical Student (80%)</h3>
+                    <p><strong>Goal:</strong> Participate confidently in discussions without feeling anxious.</p>
+                    <p><strong>Pain Point:</strong> Often feels nervous and unsure when to interject, fearing judgment.</p>
+                    <p><strong>10-80-10:</strong> Represents the majority of students who need gentle encouragement to engage.</p>
+                </div>
+                <div class="card">
+                    <h3>Persona 2 – Engaged Teacher (80%)</h3>
+                    <p><strong>Goal:</strong> Encourage balanced and meaningful participation from all students.</p>
+                    <p><strong>Pain Point:</strong> Struggles to monitor real-time engagement and ensure discussion quality.</p>
+                    <p><strong>10-80-10:</strong> Represents most teachers who want tools to facilitate inclusive discussions.</p>
+                </div>
+            </div>
+        </section>
 
-    <div id="progress" class="section">
-        <h2>Progress Log</h2>
-        <ul>
-            <li>Week 1: Group formed and topic selected.</li>
-            <li>Week 2: GitHub Page initialized.</li>
-            <li>Next: Build 2 personas and conduct user research.</li>
-        </ul>
+        <!-- Progress 板块 -->
+        <section id="progress" style="margin-top: 3rem;">
+            <h2 class="section-title">Progress Log</h2>
+            <div class="progress-log">
+                <ul>
+                    <li>Week 1: Group formed and project topic selected.</li>
+                    <li>Week 2: GitHub Page initialized and basic structure built.</li>
+                    <li>Next: Refine personas and conduct user research interviews.</li>
+                </ul>
+            </div>
+        </section>
     </div>
 </body>
 </html>
